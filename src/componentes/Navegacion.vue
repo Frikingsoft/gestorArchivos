@@ -1,7 +1,7 @@
 <template>
     <div class="navegacion col-4">
         <div class="navegar">
-            <h2 class="textos">Navegacion</h2>
+            <h2 class="textos">{{ texto }}</h2>
         </div>
         <div class="carpetas">
             <h2 class="textos">Bibliotecas</h2>
@@ -11,6 +11,16 @@
         </div>
     </div>    
 </template>
+<script setup>
+    import { ref, onMounted } from "vue"
+import { invoke } from "@tauri-apps/api/core"
+
+const texto = ref("")
+
+onMounted(async () => {
+    texto.value = await invoke("mostrar_saludo")
+})
+</script>
 <style scoped>
     *{
         color: white;

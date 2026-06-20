@@ -3,8 +3,8 @@
       <div class="titulo_costado">
         <img src="/logo.png" class="logo">
         <h1 class="titulo">estudiOS</h1>
-        <button class="boton_control">  </button>
-        <button class="boton_control">  </button>
+        <button class="boton_control"> <img src="/iconos/atras.png"/> </button>
+        <button class="boton_control"><img src="/iconos/adelante.png"/>  </button>
       </div>
       <div class="rutas">
         <p>Ruta : </p>
@@ -13,9 +13,9 @@
         <input type="text" placeholder="Buscar . . ." class="buscar">
       </div>
       <div class="botones_superior">
-         <button class="botones_accion"></button>
-         <button class="botones_accion"></button>
-         <button class="botones_accion"></button>
+         <button class="botones_accion"> <img src="/iconos/minimizar.png"> </button>
+         <button class="botones_accion"><img src="/iconos/maximizar.png"></button>
+         <button class="botones_accion"><img src="/iconos/cerrar.png"></button>
       </div>
     </div>
 </template>
@@ -35,19 +35,27 @@
   .titulo_costado{
     display: flex;
     width: 20%;
-   
+    align-items: center;
   }
   
   .logo{
     display: flex;
-    padding-left: 20px;
+    margin-left: 20px;
     width: 48px;
     height: 48px;
   }
   .boton_control{
-    width: 48px;
-    height: 48px;
+    width: 36px;
+    height: 36px;
     margin-left: 20px;
+    border: none;
+    background-color: transparent;
+   
+   
+  }
+  .boton_control img{
+    width: 100%;
+    height: 100%;
   }
   .titulo{
    
@@ -95,6 +103,12 @@
     width: 48px;
     height: 48px;
     margin-right: 10px;
+    background-color: transparent;
+    border: none;
+  }
+  .botones_accion img{
+    width: 100%;
+    height: 100%;
   }
 
 
