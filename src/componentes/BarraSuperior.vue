@@ -2,7 +2,7 @@
       <div class="barra_superior col-12">
       <div class="titulo_costado">
         <img src="/logo.png" class="logo">
-        <h1 class="titulo">estudiOS</h1>
+        <h1 class="titulo">EstudiOS</h1>
         <button class="boton_control"> <img src="/iconos/atras.png"/> </button>
         <button class="boton_control"><img src="/iconos/adelante.png"/>  </button>
       </div>
@@ -24,8 +24,7 @@
     
     display: flex;
     align-items: center;
-   
-    height: 64px;
+    height: 48px;
     border: 2px solid rgba(46, 32, 154, 0.7);
     border-radius: 10px;
     box-shadow:
@@ -41,8 +40,8 @@
   .logo{
     display: flex;
     margin-left: 20px;
-    width: 48px;
-    height: 48px;
+    width: 40px;
+    height: 40px;
   }
   .boton_control{
     width: 36px;
@@ -58,11 +57,9 @@
     height: 100%;
   }
   .titulo{
-   
-    
-
     color: white;
-    display: flex;
+  font-size: 1.5rem;
+   display: flex;
     align-items: center;
     padding-left: 20px;
 
@@ -85,13 +82,14 @@
   .buscar{
     width: 80%;
     height: 70%;
-    border-radius: 10%/90%;
+    border-radius: 10px;
     background-color: transparent;
-     border: 2px solid rgba(46, 32, 154, 0.7);
-     font-size: 2rem;
+     border: none;
+     font-size: 1.3rem;
      padding-left: 20px;
+     color: white;
   }
- 
+
   .botones_superior{
     width: 15%;
     height: 100%;
@@ -100,8 +98,8 @@
     align-items: center;    
   }
   .botones_accion{
-    width: 48px;
-    height: 48px;
+    width: 40px;
+    height: 40px;
     margin-right: 10px;
     background-color: transparent;
     border: none;

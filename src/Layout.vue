@@ -22,11 +22,8 @@
     grid-template-columns: repeat(12, 1fr);
     width: 100%;
     height: 100vh;
-   
-     background:
-        radial-gradient(circle at center, rgba(15,20,70,.15), transparent 70%),
-        linear-gradient(#02061a, #03071f);
-        
+   background-color: rgba(3, 7, 46);  
+    
   }
   .col-1  { grid-column: span 1; }
 .col-2  { grid-column: span 2; }
